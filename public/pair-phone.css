@@ -1,0 +1,42 @@
+:root{font-family:system-ui,"Malgun Gothic",sans-serif;color:#1b2a31;background:#eef1ef;line-height:1.55;--ink:#1b2a31;--muted:#4d5c62;--border:#d6dfda;--green:#176343}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;padding:clamp(1rem,5vw,3rem) 1rem}
+main{max-width:38rem;margin:auto}
+header{margin:0 0 1.2rem}
+header p{margin:0;color:var(--green);font-weight:750}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.8rem,5vw,2.55rem);letter-spacing:-.04em}
+h2{font-size:1.24rem}
+h3{font-size:1rem}
+p{color:var(--muted)}
+section{margin:1rem 0;padding:1.15rem;background:#fff;border:1px solid var(--border);border-radius:14px}
+section>p{margin:.45rem 0 .75rem}
+.connection,.notice{padding:.55rem .72rem;border-radius:7px}
+.connection{background:#dcebe1;color:#1e5037;font-weight:650}
+.notice{margin-top:.55rem;background:#edf4ec}
+.notice[data-error=true]{background:#fff0e9;color:#802f20}
+form{display:grid;gap:.4rem;justify-items:start;margin:.8rem 0}
+form label{font-weight:640}
+.check{display:flex;align-items:start;gap:.4rem;font-size:.9rem}
+.check input{margin:.32rem .06rem 0}
+input,button,select{font:inherit}
+input:not([type=checkbox]),button,select{border:1px solid #aabbb0;border-radius:7px;padding:.42rem .6rem;background:#fff;color:var(--ink)}
+input:not([type=checkbox]),select{width:min(100%,28rem)}
+button{cursor:pointer;font-weight:690}
+button.primary{background:var(--green);color:#fff;border-color:var(--green)}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #368c66;outline-offset:3px}
+figure{margin:1rem 0 0;padding:1rem;background:#f3f6f2;text-align:center;border:1px solid var(--border);border-radius:9px}
+figure img{display:block;width:min(100%,18rem);height:auto;margin:auto;image-rendering:pixelated}
+figcaption{margin-top:.35rem;color:var(--muted);font-size:.86rem}
+dl{margin:.45rem 0}
+dl div{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:.3rem;padding:.2rem 0}
+dt{color:var(--muted)}
+dd{margin:0;overflow-wrap:anywhere;font-weight:650}
+summary{cursor:pointer;color:var(--muted)}
+.refresh{font-size:.86rem}
+.process-note{margin:.9rem 0;font-size:.88rem}
+.devices{list-style:none;margin:.45rem 0 0;padding:0}
+.devices li{padding:.75rem 0;border-top:1px solid var(--border);overflow-wrap:anywhere}
+.devices li div{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}

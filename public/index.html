@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151a23">
+  <meta name="description" content="오토바이 정비소의 고객, 정비 이력, 부품 재고 관리">
+  <title>정비 데스크</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 건너뛰기</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a href="#dashboard" class="brand">
+        <img width="41" height="41" src="/icon.svg" alt="">
+        <span><strong>PIT<span>DESK</span></strong><small>오토바이 정비소 관리</small></span>
+      </a>
+      <nav class="navigation" aria-label="메인 메뉴" id="navigation"></nav>
+      <div class="sidebar-bottom" id="sidebar-bottom"></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar" id="topbar"></header>
+      <main id="content" tabindex="-1"><p class="loading">정비 장부를 불러오는 중입니다.</p></main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>

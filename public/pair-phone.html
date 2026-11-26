@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>매장폰 페어링 · 정비 데스크</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/pair-phone.css">
+  <script src="/qr.js" defer></script>
+  <script src="/pair-phone.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><p>정비 데스크</p><h1>매장폰 페어링</h1></header>
+    <p id="connection" class="connection" role="status">연결 상태를 확인하고 있습니다.</p>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section id="pairing" aria-labelledby="pair-title" hidden>
+      <h2 id="pair-title">기기 추가</h2>
+      <p>PC와 갤럭시를 같은 매장 Wi-Fi에 연결하고, 폰의 <strong>정비 데스크 문자 → 페어링 QR 스캔</strong>에서 아래 QR을 읽으세요.</p>
+      <form id="setup" hidden>
+        <label for="address">PC 네트워크 주소</label>
+        <select id="address" required></select>
+        <button class="primary" type="submit">주소 설정하고 QR 만들기</button>
+      </form>
+      <p id="no-address" hidden>PC의 네트워크 연결을 확인한 뒤 상태를 다시 불러오세요.</p>
+      <form id="invite" hidden>
+        <label for="role">연결 역할</label>
+        <select id="role" required>
+          <option value="sender">사장님 발송폰</option>
+          <option value="staff">직원 업무폰</option>
+          <option value="owner">사장님 업무폰</option>
+        </select>
+        <label id="staff-name-label" for="staff-name" hidden>직원 이름</label>
+        <input id="staff-name" maxlength="40" hidden>
+        <button id="issue" class="primary" type="submit">페어링 QR 만들기</button>
+      </form>
+      <figure id="pair-code" hidden>
+        <div id="qr-image"></div>
+        <figcaption id="expires"></figcaption>
+      </figure>
+    </section>
+    <section id="registered" aria-labelledby="registered-title" hidden>
+      <h2 id="registered-title">지정 발송폰</h2>
+      <dl><div><dt>기기</dt><dd id="phone"></dd></div><div><dt>발송 상태</dt><dd id="health"></dd></div></dl>
+      <p>폰의 <strong>정비</strong> 탭에서 PC에 저장된 작업 현황을 확인할 수 있습니다.</p>
+      <p id="start-relay" hidden>폰에서 <strong>발송 대기 시작</strong>을 눌러 주세요.</p>
+      <form id="test">
+        <h3>테스트 문자</h3><p id="test-state"></p>
+        <label for="number">테스트 수신 번호</label>
+        <input id="number" type="tel" inputmode="tel" maxlength="20" placeholder="010-0000-0000" required>
+        <label class="check"><input name="confirmed" type="checkbox" required> 이 번호로 테스트 SMS를 보냅니다.</label>
+        <button id="test-send" type="submit">테스트 발송</button>
+      </form>
+      <form id="activate" hidden>
+        <label class="check"><input name="confirmed" type="checkbox" required> 테스트 문자를 실제로 받았습니다.</label>
+        <button id="activate-send" class="primary" type="submit">매장폰 문자 켜기</button>
+      </form>
+      <button id="pause-sender" type="button">새 문자 배정 중지</button>
+      <p id="sender-drain" hidden>처리 중인 문자 결과를 기다리는 중입니다.</p>
+    </section>
+    <section id="devices" aria-labelledby="devices-title" hidden>
+      <h2 id="devices-title">등록 기기</h2>
+      <ul id="device-list" class="devices"></ul>
+    </section>
+    <p class="process-note">이 탭을 닫아도 연결은 유지됩니다. PC 호스트를 중지하려면 stop-host.bat을 실행하세요.</p>
+    <button id="refresh" class="refresh" type="button">상태 다시 확인</button>
+  </main>
+</body>
+</html>

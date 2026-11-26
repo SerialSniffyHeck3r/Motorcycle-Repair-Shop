@@ -1,0 +1,10 @@
+data/
+*.sqlite
+*.sqlite-*
+sms.local.env
+android/.build/
+android/.deps/
+android/.signing/
+
+# Signed APKs are published as GitHub release assets.
+android/*.apk

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="desk_background">#F0F5F3</color>
+    <color name="desk_surface">#FFFFFF</color>
+    <color name="desk_ink">#172A25</color>
+    <color name="desk_muted">#4A6057</color>
+    <color name="desk_border">#D3E0D9</color>
+    <color name="desk_primary">#185C46</color>
+    <color name="desk_on_primary">#FFFFFF</color>
+    <color name="desk_selected">#CCEBDB</color>
+    <color name="desk_on_selected">#174936</color>
+    <color name="desk_warning">#A13629</color>
+    <color name="desk_ripple">#26165C46</color>
+    <color name="desk_disabled">#66797169</color>
+</resources>
